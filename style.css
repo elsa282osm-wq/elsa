@@ -1,0 +1,194 @@
+/* NEW FONT from Google */
+body {
+    font-family: 'Fredoka', 'Comic Sans MS', sans-serif;
+    background: linear-gradient(135deg, #a18cd1 0%, #fbc2eb 100%);
+    /* Nice Purple-Pink Gradient */
+    text-align: center;
+    margin: 0;
+    padding: 20px;
+    height: 100vh;
+    overflow: hidden;
+    color: #4a4a4a;
+}
+
+h1 {
+    color: white;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.2);
+    margin-bottom: 5px;
+}
+
+p {
+    color: white;
+    font-size: 18px;
+    margin-top: 0;
+}
+
+.game-container {
+    max-width: 600px;
+    margin: 0 auto;
+    background: rgba(255, 255, 255, 0.95);
+    padding: 20px;
+    border-radius: 25px;
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.2);
+    border: 6px solid #fff;
+    position: relative;
+    /* For overlay positioning */
+}
+
+/* STATS BAR */
+#stats-bar {
+    font-size: 22px;
+    font-weight: 600;
+    color: #555;
+    margin: 15px 0;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    background: #f0f0f0;
+    padding: 10px;
+    border-radius: 12px;
+}
+
+#timer-display {
+    color: #ff6b6b;
+}
+
+#level-display {
+    color: #4ecdc4;
+}
+
+/* START SCREEN OVERLAY */
+#start-screen {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    /* On top of everything */
+}
+
+#start-screen h2 {
+    font-size: 36px;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* GAME AREA */
+#game-area {
+    width: 100%;
+    height: 400px;
+
+    /* GRASS EFFECT KEPT BUT REFINED */
+    background-color: #C8E6C9;
+    /* Softer Green */
+    background-image:
+        radial-gradient(circle, #A5D6A7 20%, transparent 20%),
+        radial-gradient(circle, #A5D6A7 20%, transparent 20%);
+    background-size: 40px 40px;
+    background-position: 0 0, 20px 20px;
+
+    border: 6px dashed #8D6E63;
+    /* Softer Brown */
+    border-radius: 15px;
+    position: relative;
+    margin-top: 20px;
+    overflow: hidden;
+    cursor: crosshair;
+}
+
+/* CAT - BACK TO EMOJI */
+#cat {
+    font-size: 70px;
+    /* Big Emoji Size */
+    width: 70px;
+    height: 70px;
+    line-height: 70px;
+    /* Center emoji vertically */
+
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+
+    cursor: pointer;
+    user-select: none;
+    z-index: 10;
+
+    /* Reset any background image stuff */
+    background: none;
+
+    transition: transform 0.1s;
+}
+
+#cat:active {
+    transform: translate(-50%, -50%) scale(0.8) rotate(-10deg);
+}
+
+/* ANIMATIONS REMOVED FOR CLEANER MOVEMENT */
+
+/* CONTROL BUTTONS */
+#game-controls {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 80%;
+    background: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+    z-index: 50;
+    text-align: center;
+}
+
+#control-msg {
+    font-size: 32px;
+    margin-bottom: 20px;
+}
+
+button {
+    font-family: 'Fredoka', sans-serif;
+    font-size: 22px;
+    padding: 12px 30px;
+    margin: 10px;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    font-weight: 600;
+}
+
+button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.15);
+}
+
+button:active {
+    transform: translateY(1px);
+}
+
+#btn-start-game {
+    background: linear-gradient(45deg, #FF512F, #DD2476);
+    /* Orange-Pink Gradient */
+    color: white;
+    font-size: 28px;
+    padding: 15px 40px;
+}
+
+#btn-restart {
+    background-color: #ff6b6b;
+    color: white;
+}
+
+#btn-next-level {
+    background-color: #4ecdc4;
+    color: white;
+}

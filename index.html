@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catch the Dancing Cat</title>
+    <!-- Link our CSS file -->
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Fredoka & Rubik Bubbles -->
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@400;600&family=Rubik+Bubbles&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <div class="game-container">
+        <h1>Catch the Dancing Cat! 🐱</h1>
+        <p>Click the cat as fast as you can!</p>
+
+        <div id="stats-bar">
+            <span id="score-board">Score: 0</span>
+            <span id="timer-display">Time: 30s</span>
+            <span id="level-display">Level: 1</span>
+        </div>
+
+        <!-- START SCREEN OVERLAY -->
+        <div id="start-screen">
+            <!-- Bubble Title -->
+            <h2 class="bubble-title">Catch The Cat!</h2>
+
+            <button id="btn-start-game" class="pulse-btn">START GAME ▶️</button>
+
+            <!-- Decorative Transparent Cats (Background) -->
+            <div class="bg-cats">
+                <span class="float-cat" style="top: 10%; left: 10%;">🐱</span>
+                <span class="float-cat" style="top: 20%; right: 15%;">🐱</span>
+                <span class="float-cat" style="top: 70%; left: 20%;">🐱</span>
+                <span class="float-cat" style="top: 60%; right: 10%;">🐱</span>
+                <span class="float-cat" style="top: 85%; left: 50%;">🐱</span>
+            </div>
+        </div>
+
+        <div id="game-controls" style="display: none;">
+            <h2 id="control-msg">GAME OVER!</h2>
+            <button id="btn-restart">Play Again 🔄</button>
+            <button id="btn-next-level">Next Level ➡️</button>
+        </div>
+
+        <!-- This is where the cat will live -->
+        <div id="game-area">
+            <div id="cat">🐱</div>
+        </div>
+    </div>
+
+    <!-- Link our JavaScript file -->
+    <script src="script.js"></script>
+</body>
+
+</html>
